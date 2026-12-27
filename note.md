@@ -1,6 +1,6 @@
 # Operating System Security Basics
 
-![Operating System Security Basics](banner.png)
+![Operating System Security Basics](https://raw.githubusercontent.com/Esrafil1999/operating-system-security-basics/cd07406/banner.png)
 
 **Author:** Md Esrafil Hossen
 **Role:** Cybersecurity Researcher, Dhaka
