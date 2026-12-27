@@ -1,4 +1,4 @@
-![Operating System Security Basics](banner.png?v=2)
+![Operating System Security Basics](https://raw.githubusercontent.com/Esrafil1999/operating-system-security-basics/cd07406/banner.png)
 
 # Operating System Security Basics
 
