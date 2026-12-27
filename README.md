@@ -1,4 +1,4 @@
-![Operating System Security Basics](https://raw.githubusercontent.com/Esrafil1999/operating-system-security-basics/cd07406/banner.png)
+![Operating System Security Basics](banner-personal.png)
 
 # Operating System Security Basics
 
@@ -7,6 +7,7 @@ Study notes on operating system security — core concepts, protections, and har
 ## Read the note
 
 - [Operating System Security Basics — full note](note.md)
+- [Download the complete notes (PDF)](operating-systems-complete-notes.pdf)
 
 ## Contents covered
 
