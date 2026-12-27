@@ -3,7 +3,7 @@
 ![Operating System Security Basics](banner.png)
 
 **Author:** Md Esrafil Hossen
-**Role:** Founder & CEO, Synvora IT, Dhaka
+**Role:** Cybersecurity Researcher, Dhaka
 **Topic:** Kernel, permissions, processes, services, and hardening across Windows, Linux, macOS, Android, and iOS
 
 > These are research and lab-study notes. Commands are for systems I own or am authorised to test. Operating-system security starts with one question: *who is allowed to do what, and what happens when that boundary fails?*
@@ -587,5 +587,5 @@ Good security work connects a technical observation to a realistic consequence a
 ---
 
 **Md Esrafil Hossen**
-Founder & CEO, Synvora IT, Dhaka
+Cybersecurity Researcher, Dhaka
 Cybersecurity research notes: identity, privilege, evidence, and least-privilege design.
