@@ -1,4 +1,4 @@
-![Operating System Security Basics](banner.png)
+![Operating System Security Basics](banner.png?v=2)
 
 # Operating System Security Basics
 
